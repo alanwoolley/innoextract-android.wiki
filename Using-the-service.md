@@ -6,7 +6,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'uk.co.armedpineapple.innoextract:service:1.1.0'
+    implementation 'uk.co.armedpineapple.innoextract:service:1.1.1'
 }
 ```
 
